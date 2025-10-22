@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Balón de Microfútbol</title>
+    <style>
+        body {            font-family: 'Arial', sans-serif;
+            background-color: #f3f3f3;
+            color: #222;
+            margin: 0;
+            padding: 0; }
+        header {            background-color: #006400;
+            color: white;
+            text-align: center;
+            padding: 1.5em 0;  }
+        section {           max-width: 900px;
+            margin: 2em auto;
+            background: white;
+            padding: 2em;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        h1, h2 { color: #006400; }
+        p {      line-height: 1.6;
+            text-align: justify;}
+        footer {     text-align: center;
+            background-color: #222;
+            color: white;
+            padding: 1em 0;
+            margin-top: 2em;}
+        .image-container {
+            text-align: center;
+            margin: 2em 0;}
+        .image-container img {
+            max-width: 80%;
+            border-radius: 10px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>El Balón de Microfútbol</h1>
+        <p>Historia, origen y características del balón usado en el microfútbol colombiano</p>
+    </header>
+
+    <section>
+        <h2>¿Qué es el Balón de Microfútbol?</h2>
+        <p>
+            El balón de microfútbol, también conocido simplemente como "balón de micro", es el esférico utilizado en el 
+            microfútbol, una modalidad del fútbol que se juega en espacios reducidos y sobre superficies duras. 
+            Este balón se caracteriza por ser más pequeño y tener un rebote controlado, lo que facilita el dominio 
+            y la precisión durante el juego.
+        </p>
+        <div class="image-container">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Futsal_ball_1.jpg" alt="Balón de microfútbol">
+        </div>
+        <h2>Origen del Microfútbol</h2>
+        <p>
+            El microfútbol nació en Colombia en el año <strong>1968</strong>, gracias al profesor 
+            <strong>Juancho Ortiz</strong>. Esta disciplina fue creada como una adaptación del fútbol tradicional, 
+            pensada para practicarse en espacios pequeños, como canchas de cemento o coliseos cubiertos.
+        </p>
+        <h2>Características del Balón</h2>
+        <ul>
+            <li>Diámetro menor que el balón de fútbol tradicional.</li>
+            <li>Menor rebote para facilitar el control.</li>
+            <li>Material resistente al desgaste por superficies duras.</li>
+            <li>Usualmente de color llamativo para mejor visibilidad en interiores.</li>
+        </ul>
+    </section>
+    <footer>
+        <p>© 2025 Historia del Balón de Microfútbol | Diseñado por ChatGPT</p>
+    </footer>
+</body>
+</html>
